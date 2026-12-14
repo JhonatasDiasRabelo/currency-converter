@@ -1,0 +1,20 @@
+@import url(./main.css);
+@import url(./button.css);
+@import url(./section.css);
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Roboto", sans-serif;
+    outline: none;
+}
+
+body {
+    background-color: #8a51fc;
+}
+
+.logo {
+    width: 300px;
+    display: block;
+    margin: 20px auto;
+}

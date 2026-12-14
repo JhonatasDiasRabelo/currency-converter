@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./styles/style.css">
+    <title>Convert Money</title>
+</head>
+
+<body>
+    <img src="./assets/logo.gif" alt="logo-convert-money" class="logo">
+
+    <main>
+        <label>
+            Converter <b>de</b>
+            <select>
+                <option>R$ Real Brasileiro</option>
+            </select>
+        </label>
+        <label>
+            Converter <b>para</b>
+            <select class="currency-select">
+                <option value="dolar">US$ Dólar Americano</option>
+                <option value="euro">€ Euro</option>
+            </select>
+        </label>
+
+        <label>
+            Valor
+            <input type="text" placeholder="R$ 10.000,00" class="input-currency">
+        </label>
+
+        <button>Converter</button>
+
+        <section>
+            <div class="currency-box">
+                <img src="./assets/real.png" alt="logo-brazil">
+                <p class="currency">Real</p>
+                <p class="currency-value-convert ">R$ 0,00</p>
+            </div>
+
+            <img src="./assets/arrow.png" alt="arrow" class="arrow-img" onchange="">
+            <div class="currency-box">
+
+                <img src="./assets/dolar.png" alt="logo-eua" class="country">
+                <p class="currency" id="currency-name">Dólar</p>
+                <p class="currency-value">US$ 0.0</p>
+            </div>
+        </section>
+    </main>
+
+    <script src="./javascript/script.js"></script>
+</body>
+
+</html>
